@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horn Pisey — IT Auditor & Governance Portfolio</title>
+<meta name="description" content="Horn Pisey — IT Auditor specializing in IT Governance, Risk & Compliance. Portfolio showcasing experience, skills, certifications and achievements.">
+
+<!-- ============================================================
+     FAVICON — replace /assets/favicon.png with your own icon
+     Recommended: 32x32px or 64x64px, .png or .svg
+============================================================ -->
+<link rel="icon" type="image/png" href="assets/favicon.png">
+
+<!-- Google Fonts: Plus Jakarta Sans (display), Inter (body), JetBrains Mono (meta/labels) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     BACKGROUND NOISE / GRID DECORATION (pure CSS, no image needed)
+============================================================ -->
+<div class="bg-grid" aria-hidden="true"></div>
+
+<!-- ============================================================
+     MODULE: HEADER & NAVIGATION
+     Sticky glassmorphism header.
+============================================================ -->
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">HP</span>
+      <span class="logo-name">Horn Pisey</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <ul class="nav-list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Achievements</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <!-- Theme toggle: switches data-theme between dark/light -->
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme" title="Toggle theme">
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+
+      <!-- RESUME DOWNLOAD CTA replace assets/resume.pdf with your actual resume file -->
+      <a href="assets/resume.pdf" download class="btn btn-primary btn-sm">
+        Download Resume
+      </a>
+    </div>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============================================================
+       MODULE: HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">$ whoami — <span class="eyebrow-blink">open to Senior IT Officer (Governance) roles</span></p>
+        <h1 class="hero-name">Horn Pisey</h1>
+        <p class="hero-title">IT Auditor · IT Governance, Risk &amp; Compliance</p>
+        <p class="hero-pitch">
+          I support IT audits and governance work from IT general controls (ITGC) and
+          access reviews to risk assessment and information security helping teams stay
+          secure, compliant, and audit-ready. Currently a final-year IT student specializing
+          in cybersecurity and IT risk management.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View My Achievements</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+
+        <div class="hero-meta">
+          <span class="hero-meta-item">📍 Phnom Penh City, Cambodia</span>
+          <span class="hero-meta-item">✉️ hornpisey22@mekong.edu.kh</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-photo-frame">
+          <img
+            src="assets/photo_2026-08-15_07-44-09.jpg"
+            alt="Portrait of Horn Pisey"
+            class="hero-photo"
+            width="630" height="630"
+            loading="eager">
+        </div>
+        <div class="hero-photo-tag">
+          <span class="mono">role.status</span>
+          <strong>Open to work</strong>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============================================================
+       MODULE: ABOUT / PROFESSIONAL PROFILE
+  ============================================================ -->
+  <section class="section about" id="about">
+    <div class="container about-inner">
+      <div class="about-visual">
+        <!-- ============================================================
+             IMAGE PLACEHOLDER — ABOUT SECTION PHOTO
+             Currently reusing the profile photo. Swap assets/about.jpg
+             in for a different candid/workspace shot if you have one.
+        ============================================================ -->
+        <div class="about-photo-frame">
+          <img
+            src="assets/profile.jpg"
+            alt="Horn Pisey"
+            class="about-photo"
+            loading="lazy">
+        </div>
+      </div>
+
+      <div class="about-copy">
+        <p class="section-eyebrow">01 About</p>
+        <h2 class="section-title">A little more about my work.</h2>
+
+        <p class="about-paragraph">
+          I'm an IT student and IT Auditor based in Phnom Penh, currently in my final year
+          of a Bachelor's degree in Information Technology, focused on cybersecurity, network
+          security, and IT risk management. My hands-on experience spans IT general controls
+          (ITGC), access management, network security, backup &amp; disaster recovery, and
+          regulatory compliance.
+        </p>
+        <p class="about-paragraph">
+          I am detail-oriented, adaptable, and team-oriented, with a strong passion for IT
+          audit, risk management, and information security. I'm committed to ensuring that
+          systems, processes, and controls comply with organizational policies and industry
+          standards — approaching every task with integrity, discipline, and a drive to keep
+          developing my expertise in IT auditing.
+        </p>
+
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-number">3.25</span>
+            <span class="stat-label">GPA Electrical Science</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">8+</span>
+            <span class="stat-label">Certifications &amp; Trainings</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">87.58%</span>
+            <span class="stat-label">State Exam Score</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MODULE: WORK EXPERIENCE / CAREER TIMELINE
+  ============================================================ -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <p class="section-eyebrow">02 Experience</p>
+      <h2 class="section-title">Career history.</h2>
+
+      <div class="timeline">
+
+        <!-- TIMELINE ITEM 1 -->
+        <article class="timeline-item">
+          <div class="timeline-marker">
+            <img src="https://placehold.co/56x56/12161f/d9a441?text=CM" alt="Camma Microfinance Limited logo" class="timeline-logo" loading="lazy">
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-head">
+              <h3 class="timeline-role">IT Auditor</h3>
+              <span class="timeline-date mono">2026—Present</span>
+            </div>
+            <p class="timeline-company">Camma Microfinance Limited · Phnom Penh</p>
+            <ul class="timeline-achievements">
+              <li>Support IT audits covering IT General Controls (ITGC), access management, network security, and backup &amp; disaster recovery.</li>
+              <li>Assess IT risks, collect audit evidence, document findings, and recommend control improvements.</li>
+              <li>Apply the Technology and Cyber Risk Management Guidelines (TCRMG) and IT governance / information security best practices.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TIMELINE ITEM 2 -->
+        <article class="timeline-item">
+          <div class="timeline-marker">
+            <img src="https://placehold.co/56x56/12161f/5fb3a3?text=MB" alt="Metropolitan Internal Brands logo" class="timeline-logo" loading="lazy">
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-head">
+              <h3 class="timeline-role">Stock Take Officer (Internal Audit &amp; Inventory)</h3>
+              <span class="timeline-date mono">2025 (6 months)</span>
+            </div>
+            <p class="timeline-company">Metropolitan Internal Brands</p>
+            <ul class="timeline-achievements">
+              <li>Conducted stock counts and verified inventory accuracy across store locations.</li>
+              <li>Supported internal audits alongside the finance and operations teams.</li>
+              <li>Ensured proper stock control procedures were followed and documented.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TIMELINE ITEM 3 -->
+        <article class="timeline-item">
+          <div class="timeline-marker">
+            <img src="https://placehold.co/56x56/12161f/d9a441?text=AD" alt="ADTEC Company logo" class="timeline-logo" loading="lazy">
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-head">
+              <h3 class="timeline-role">Intern</h3>
+              <span class="timeline-date mono">2024</span>
+            </div>
+            <p class="timeline-company">ADTEC Company</p>
+            <ul class="timeline-achievements">
+              <li>Assisted with installation of cable telephone systems for client sites.</li>
+              <li>Worked on CCTV installation and configuration.</li>
+              <li>Supported setup of data and Wi-Fi network systems.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MODULE: SKILLS & TECHNOLOGIES
+  ============================================================ -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <p class="section-eyebrow">03 — Skills</p>
+      <h2 class="section-title">Skills &amp; technologies.</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3 class="skill-cat">IT Audit &amp; Security</h3>
+          <div class="pill-group">
+            <span class="pill">Network Security Fundamentals</span>
+            <span class="pill">Risk Assessment &amp; CIA Triad</span>
+            <span class="pill">IT General Controls (ITGC)</span>
+            <span class="pill">Risk Gap Analysis</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-cat">Technical Skills</h3>
+          <div class="pill-group">
+            <span class="pill">Linux Basic Commands</span>
+            <span class="pill">Python (Basic)</span>
+            <span class="pill">Basic Power BI</span>
+            <span class="pill">AutoCAD (M&amp;E Design)</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-cat">Tools &amp; Methodologies</h3>
+          <div class="pill-group">
+            <span class="pill">GitHub</span>
+            <span class="pill">Microsoft Office</span>
+            <span class="pill">Report Standard</span>
+            <span class="pill">TCRMG Guidelines</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-cat">Languages</h3>
+          <div class="pill-group">
+            <span class="pill">Khmer — Fluent</span>
+            <span class="pill">English — Diploma (IEAP)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MODULE: KEY ACHIEVEMENTS & TRAININGS
+       (Adapted from "Featured Projects" — showcases real certificates
+       instead of dev projects, since this is an IT audit portfolio.)
+  ============================================================ -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <p class="section-eyebrow">04 — Achievements</p>
+      <h2 class="section-title">Key trainings &amp; certificates.</h2>
+
+      <div class="project-grid">
+
+        <!-- ACHIEVEMENT CARD 1 -->
+        <article class="project-card">
+          <div class="project-image-frame">
+            <img src="assets/certs/cert-it-audit.jpg" alt="Certificate of Participation — IT Audit webinar, KICPAA" class="project-image" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">IT Audit Webinar</h3>
+            <p class="project-desc">
+              Participated in a professional development webinar on IT Audit, covering
+              current audit practices and IT risk topics relevant to financial institutions.
+            </p>
+            <div class="pill-group project-tags">
+              <span class="pill pill-sm">IT Audit</span>
+              <span class="pill pill-sm">KICPAA</span>
+              <span class="pill pill-sm">CPD: 2 Hours</span>
+            </div>
+            <p class="project-impact">📅 Issued 29 April 2026 Phnom Penh, Cambodia</p>
+            <div class="project-links">
+              <a href="assets/certs/cert-it-audit.jpg" target="_blank" rel="noopener" class="link-arrow">View Certificate →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ACHIEVEMENT CARD 2 -->
+        <article class="project-card">
+          <div class="project-image-frame">
+            <img src="assets/certs/cert-onboarding.jpg" alt="Certificate of Participation — Staff on Boarding Program, Camma Microfinance" class="project-image" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Staff on Boarding Program</h3>
+            <p class="project-desc">
+              Completed Camma Microfinance Limited's staff onboarding program, covering
+              company policy, compliance culture, and operational procedures.
+            </p>
+            <div class="pill-group project-tags">
+              <span class="pill pill-sm">Onboarding</span>
+              <span class="pill pill-sm">Compliance</span>
+              <span class="pill pill-sm">Camma Microfinance</span>
+            </div>
+            <p class="project-impact">📅 Held 01–05 June 2026 Camma Microfinance Limited</p>
+            <div class="project-links">
+              <a href="assets/certs/cert-onboarding.jpg" target="_blank" rel="noopener" class="link-arrow">View Certificate →</a>
+            </div>
+            
+          </div>
+        </article>
+
+        <!-- ACHIEVEMENT CARD 3 -->
+        <article class="project-card">
+          <div class="project-image-frame">
+            <img src="assets/certs/cert-autocad.jpg" alt="Certificate of Appreciation — AutoCAD Draftsman Design M&E Skills" class="project-image" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">AutoCAD Draftsman Design (M&amp;E)</h3>
+            <p class="project-desc">
+              Passed the AutoCAD Draftsman Design M&amp;E Skills exam, demonstrating technical
+              drafting ability for mechanical &amp; electrical design work.
+            </p>
+            <div class="pill-group project-tags">
+              <span class="pill pill-sm">AutoCAD</span>
+              <span class="pill pill-sm">M&amp;E Design</span>
+              <span class="pill pill-sm">LMC School</span>
+            </div>
+            <p class="project-impact">📅 Issued 12 February 2024 — Phnom Penh, Cambodia</p>
+            <div class="project-links">
+              <a href="assets/certs/cert-autocad.jpg" target="_blank" rel="noopener" class="link-arrow">View Certificate →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MODULE: EDUCATION & CERTIFICATIONS
+  ============================================================ -->
+  <section class="section education" id="certifications">
+    <div class="container">
+      <p class="section-eyebrow">05 — Education</p>
+      <h2 class="section-title">Education &amp; certifications.</h2>
+
+      <div class="edu-grid">
+        <div class="edu-card">
+          <h3 class="edu-card-title">Degrees</h3>
+          <div class="edu-item">
+            <img src="https://placehold.co/48x48/12161f/d9a441?text=U" alt="Cambodian Mekong University logo" class="edu-logo" loading="lazy">
+            <div>
+              <p class="edu-name">B.Sc. Information Technology (in progress)</p>
+              <p class="edu-sub">Cambodian Mekong University · 2023 — Present (final year)</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <img src="https://placehold.co/48x48/12161f/5fb3a3?text=E" alt="Institute of Electrical Science logo" class="edu-logo" loading="lazy">
+            <div>
+              <p class="edu-name">Associate's Degree in Electricity</p>
+              <p class="edu-sub">Institute of Electrical Science · 2022 — 2025 · GPA 3.25</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <img src="https://placehold.co/48x48/12161f/d9a441?text=H" alt="High School logo" class="edu-logo" loading="lazy">
+            <div>
+              <p class="edu-name">General Education (BaccII)</p>
+              <p class="edu-sub">Pursat High School · 2019 — 2022</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <h3 class="edu-card-title">Certifications</h3>
+          <div class="edu-item">
+            <img src="https://placehold.co/48x48/12161f/5fb3a3?text=✓" alt="IT Audit certificate badge" class="edu-logo" loading="lazy">
+            <div>
+              <p class="edu-name">IT Audit Webinar — Certificate of Participation</p>
+              <p class="edu-sub">KICPAA · April 2026</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <img src="https://placehold.co/48x48/12161f/5fb3a3?text=✓" alt="Staff onboarding certificate badge" class="edu-logo" loading="lazy">
+            <div>
+              <p class="edu-name">Staff on Boarding Program</p>
+              <p class="edu-sub">Camma Microfinance Limited · June 2026</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <img src="https://placehold.co/48x48/12161f/5fb3a3?text=✓" alt="English diploma badge" class="edu-logo" loading="lazy">
+            <div>
+              <p class="edu-name">English for Academic Purposes (IEAP) Diploma</p>
+              <p class="edu-sub">Pannasastra University · 2024 — 2025 (1,200 hours)</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <img src="https://placehold.co/48x48/12161f/5fb3a3?text=✓" alt="AutoCAD badge" class="edu-logo" loading="lazy">
+            <div>
+              <p class="edu-name">AutoCAD Draftsman Design M&amp;E Skills</p>
+              <p class="edu-sub">LMC School · February 2024</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <img src="https://placehold.co/48x48/12161f/5fb3a3?text=✓" alt="Microsoft Office badge" class="edu-logo" loading="lazy">
+            <div>
+              <p class="edu-name">Microsoft Office (Word, Excel, PowerPoint)</p>
+              <p class="edu-sub">E-Learning Polytechnic Center · 2022</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <img src="https://placehold.co/48x48/12161f/5fb3a3?text=✓" alt="Cable seminar badge" class="edu-logo" loading="lazy">
+            <div>
+              <p class="edu-name">Cable Construction &amp; Application Seminar</p>
+              <p class="edu-sub">Keystone Cable Academy · September 2024</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <h3 class="edu-card-title">Ongoing Learning</h3>
+          <p class="edu-note">
+            Currently in my final year of a Bachelor's degree in Information Technology,
+            deepening my knowledge of network protocols, the CIA Triad, IT risk assessment,
+            and information security principles — while continuing hands-on IT audit work
+            in a live compliance environment.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MODULE: CONTACT
+  ============================================================ -->
+  <section class="section contact" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-info">
+        <p class="section-eyebrow">06 — Contact</p>
+        <h2 class="section-title">Let's work together.</h2>
+        <p class="contact-lead">
+          Have an opportunity in IT audit, governance, or information security? My inbox
+          is always open — I'd love to hear from you.
+        </p>
+
+        <ul class="contact-details">
+          <li><span class="mono">Email</span><a href="mailto:hornpisey22@mekong.edu.kh">hornpisey22@mekong.edu.kh</a></li>
+          <li><span class="mono">Phone</span><a href="tel:+855892846192">+855 892 846 92</a></li>
+          <li><span class="mono">Location</span><span>St271, Sangkat Terk Tla Khan Sensok, Phnom Penh City</span></li>
+        </ul>
+
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="LinkedIn profile">LinkedIn</a>
+          <a href="#" class="social-link" aria-label="GitHub profile">GitHub</a>
+          <a href="#" class="social-link" aria-label="Twitter / X profile">Twitter</a>
+        </div>
+      </div>
+
+      <!-- ============================================================
+           CONTACT FORM — outline only, no backend wired up.
+           See README.md for how to connect a form backend on Vercel.
+      ============================================================ -->
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about the role or project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     MODULE: FOOTER
+============================================================ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-copy">© <span id="year"></span> Horn Pisey. All rights reserved.</p>
+
+    <nav class="footer-nav">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Achievements</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#top" class="back-to-top" id="back-to-top" aria-label="Back to top">↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
